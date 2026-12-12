@@ -41,17 +41,22 @@ export function Faq({ items }: { items: { q: string; a: string }[] }) {
       {items.map((it, i) => {
         const isOpen = open === i;
         return (
-          <div key={it.q} className="hm-faq-row">
+          <div key={it.q} className={`hm-faq-row${isOpen ? " is-open" : ""}`}>
             <button
               type="button"
               className="hm-faq-q"
               aria-expanded={isOpen}
+              aria-controls={`faq-${i}`}
               onClick={() => setOpen(isOpen ? -1 : i)}
             >
               <span>{it.q}</span>
               <span className={`hm-faq-ico${isOpen ? " is-open" : ""}`} aria-hidden="true" />
             </button>
-            {isOpen && <p className="hm-faq-a">{it.a}</p>}
+            <div className="hm-faq-body" id={`faq-${i}`} role="region" aria-hidden={!isOpen}>
+              <p className="hm-faq-a">
+                <span>{it.a}</span>
+              </p>
+            </div>
           </div>
         );
       })}
