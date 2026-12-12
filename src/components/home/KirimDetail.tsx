@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { DetailForm } from "./FormClient";
-import { CtaSection, SiteFooter, SiteHeader } from "./shared";
+import { SiteFooter, SiteHeader } from "./shared";
 
 export function KirimDetail() {
   return (
@@ -22,7 +22,6 @@ export function KirimDetail() {
         </div>
       </section>
 
-      <CtaSection />
       <SiteFooter />
     </div>
   );
