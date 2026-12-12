@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Libre_Bodoni, Manrope } from "next/font/google";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -18,20 +19,23 @@ const serif = localFont({
   display: "swap",
 });
 
+const libreBodoni = Libre_Bodoni({ variable: "--font-libre-bodoni", subsets: ["latin"], weight: "400" });
+const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], weight: ["400", "500", "600", "700"] });
+
 const description =
-  "Wedding organizer di Jakarta dan sekitarnya. Perencanaan pernikahan menyeluruh, koordinasi hari-H, dekorasi, katering, rias, dan dokumentasi. Paket mulai Rp 15.000.000.";
+  "Boenda Ida Wedding melayani pernikahan adat Minang, Sunda, Jawa, dan Betawi di Depok sejak 2011. Paket lengkap: WO, katering prasmanan, dekorasi pelaminan, rias busana adat, dokumentasi, dan MC.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Boenda Ida Wedding Organizer | Perencanaan Pernikahan di Jakarta",
-    template: "%s | Boenda Ida",
+    default: "Boenda Ida Wedding — Wedding Organizer & Catering Depok",
+    template: "%s | Boenda Ida Wedding",
   },
   description,
   applicationName: SITE_NAME,
   keywords: [
-    "wedding organizer Jakarta",
-    "wedding planner Jakarta",
+    "wedding organizer Depok",
+    "catering pernikahan Depok",
     "paket pernikahan",
     "jasa wedding organizer",
     "Boenda Ida",
@@ -63,7 +67,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${sans.variable} ${serif.variable}`} suppressHydrationWarning>
+    <html lang="id" className={`${sans.variable} ${serif.variable} ${libreBodoni.variable} ${manrope.variable}`} suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );
