@@ -110,6 +110,10 @@
 /* Testimoni */
 .hm-testi { gap: 16px; }
 .hm-banner { position: relative; width: 100%; max-width: 1280px; min-height: 513px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 24px; padding: 48px; color: #fff; text-align: center; overflow: hidden; }
+/* Testimoni: kartu menumpuk, kartu berikutnya menimpa saat di-scroll */
+.hm-testi .hm-banner { position: sticky; top: 32px; }
+.hm-testi .hm-banner:nth-child(2) { box-shadow: 0 -12px 32px rgba(20,16,12,.18); }
+.hm-testi .hm-banner:nth-child(3) { box-shadow: 0 -12px 32px rgba(20,16,12,.18); }
 .hm-banner-shade { position: absolute; inset: 0; background: rgba(20,16,12,.66); }
 .hm-cta .hm-banner-shade { background: rgba(20,16,12,.68); }
 .hm-banner > :not(.hm-banner-shade):not(img) { position: relative; z-index: 1; }
@@ -404,6 +408,7 @@
   /* Testimoni */
   .hm-testi { gap: 16px; }
   .hm-banner { min-height: 0; padding: 24px; gap: 16px; }
+  .hm-testi .hm-banner { top: 16px; }
   .hm-banner blockquote { font-size: 20px; line-height: 28px; }
   .hm-banner figcaption { font-size: 14px; line-height: 20px; }
   .hm-testi-two { flex-direction: column; gap: 32px; margin-top: 32px; }
