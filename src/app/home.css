@@ -501,3 +501,8 @@
 /* Pembungkus halaman (pengganti .lp dari proyek utama) */
 .lp { width: 100%; display: flex; flex-direction: column; color: #332920; font-family: var(--font-manrope), system-ui, sans-serif; }
 .lp main { display: contents; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }

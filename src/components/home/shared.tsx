@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { MobileMenu } from "./MobileMenu";
+import { SmoothScroll } from "./SmoothScroll";
 import { INSTAGRAM_URL, WA_BASE, WA_URL } from "./constants";
 
 export { INSTAGRAM_URL, WA_BASE, WA_URL };
@@ -48,6 +49,7 @@ export function Btn({
 export function SiteHeader() {
   return (
     <header className="hm-header">
+      <SmoothScroll />
       <div className="hm-header-l">
         <Link href="/" className="hm-logo" aria-label="Boenda Ida Wedding">
           <Image src="/images/home/logo.png" alt="" width={46} height={40} />

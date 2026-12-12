@@ -37,7 +37,7 @@ export function MobileMenu({ links, waUrl }: { links: { label: string; href: str
         </svg>
       </button>
       {open && (
-        <nav id="hm-mmenu" className="hm-mmenu" aria-label="Menu">
+        <nav id="hm-mmenu" className="hm-mmenu" data-lenis-prevent aria-label="Menu">
           {links.map((l) => (
             <Link key={l.label} href={l.href} onClick={() => setOpen(false)}>
               {l.label}
