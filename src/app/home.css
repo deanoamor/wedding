@@ -153,7 +153,6 @@
 
 
 /* ===== Paket & Harga ===== */
-.hm-hero-sub { height: 640px; min-height: 0; }
 .hm-hero-shade-sub { background: linear-gradient(to bottom, rgba(20,16,12,0) 20%, rgba(20,16,12,.6) 55%, rgba(20,16,12,.9) 100%); }
 .hm-sub-body { gap: 24px; padding: 64px 24px; text-align: center; }
 .hm-crumb { font-size: 16px; line-height: 22px; }
@@ -275,7 +274,6 @@
 
 
 /* ===== Form kirim detail & budget ===== */
-.hm-hero-form { height: 480px; min-height: 0; }
 .hm-formsec { display: flex; justify-content: center; padding: 100px 120px; background: var(--beige); }
 .hm-formcard { width: 100%; max-width: 736px; padding: 48px; background: #fff; border: 1px solid #d8d1c8; }
 .hm-form { display: flex; flex-direction: column; gap: 32px; }
@@ -305,7 +303,6 @@
 
 .hm-mbr, .hm-mob { display: none; }
 .hm-burger-wrap { display: none; }
-.hm-hero-detail { }
 
 /* ===== Mobile — mengikuti frame Figma 390 px ===== */
 @media (max-width: 900px) {
@@ -336,9 +333,6 @@
   .hm-hero-body { padding: 24px 24px 40px; gap: 16px; }
   .hm-actions { flex-direction: column; width: 100%; gap: 16px; }
   .hm-actions .hm-btn { width: 100%; padding: 0 16px; }
-  .hm-hero-sub { height: 480px; }
-  .hm-hero-form { height: 400px; min-height: 0; }
-  .hm-hero-detail { height: 640px; }
   .hm-sub-body { padding: 24px 24px 40px; gap: 16px; }
   .hm-crumb { font-size: 14px; line-height: 19px; }
   .hm-sub-hero { font-size: 16px; line-height: 24px; max-width: none; }
