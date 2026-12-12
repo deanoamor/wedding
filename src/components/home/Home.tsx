@@ -181,11 +181,6 @@ export function Home() {
       <section className="hm-sec" id="galeri">
         <div className="hm-head hm-head-gal">
           <h2 className="hm-h-lg">Hasil kerja kami</h2>
-          <div className="hm-filter" aria-hidden="true">
-            {["Semua", "Sunda", "Jawa", "Minang", "Betawi", "Nasional"].map((c) => (
-              <span key={c}>{c}</span>
-            ))}
-          </div>
         </div>
         <div className="hm-gal">
           <div className="hm-gal-row">
