@@ -7,7 +7,7 @@ const facts = [
   { v: "2011", l: "berdiri di Tapos, Depok" },
   { v: "500+", l: "pernikahan ditangani" },
   { v: "1 tim", l: "tanpa outsource" },
-  { v: "35 rb", l: "pengikut Instagram" },
+  { v: "8 adat", l: "dari Sunda sampai Aceh" },
 ];
 
 const pakets = [
