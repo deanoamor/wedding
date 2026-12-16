@@ -1,58 +1,81 @@
 import Image from "next/image";
-import { menuPackages } from "./menuData";
 import { Faq, MenuTabs } from "./PaketClient";
 import { Btn, CtaSection, SiteFooter, SiteHeader, waPaket } from "./shared";
 
+// Isi paket, menu, dan gubukan dari brosur.
 const pakets = [
   {
     name: "Paket Favorite",
     porsi: "500 porsi (± 250 undangan)",
-    price: "Rp 38.500.000",
+    price: "Rp 55–60 juta",
     img: "/images/home/paket-favorite-2.jpg",
     rows: [
-      "400 buffet utama + 100 buffet keluarga",
-      "Gubukan: bakso, siomay @150 porsi, es krim 2 galon",
-      "Dekor catering: buffet, dessert & VIP, initial nama",
-      "Pelaminan adat 1 set + bunga, gazebo, standing flower",
-      "Rias & busana akad + resepsi",
-      "Pendamping 2, pagar ayu 4, among tamu 4",
-      "Dokumentasi: album 10 sheet, video",
+      "Buffet utama 400 porsi (Menu A)",
+      "Gubukan: bakso 150 porsi, siomay 150 porsi, es krim 2 galon",
+      "Dekor catering: buffet & dessert utama, VIP + pembatas, 2 huruf inisial nama",
+      "Pelaminan 1 set sesuai adat + bunga, karpet & gazebo jalan, standing flower 3 pasang, mini garden (jika perlu)",
+      "Rias akad, rias & busana resepsi: pendamping (orang tua) 2 pasang, pagar ayu 4 orang, among tamu 4 pasang",
+      "Perlengkapan: kotak angpau 2, janur, umbul-umbul, spidol, buku tamu",
+      "Dokumentasi: album kolase 10 sheet, video shooting, master foto (Google Drive)",
       "MC akad + resepsi",
     ],
-    bonus: "Bonus: undangan digital + backdrop photobooth",
+    bonus: "Bonus: buffet keluarga 100 porsi + menu akad soto ayam & nasi 100 porsi + dekorasi meja penerima tamu",
   },
   {
     name: "Paket Exclusive",
     porsi: "800 porsi (± 400 undangan)",
-    price: "Rp 62.000.000",
+    price: "Rp 75–80 juta",
     img: "/images/home/paket-exclusive-2.jpg",
     rows: [
-      "700 buffet utama + 100 buffet keluarga",
-      "Gubukan: bakso malang, siomay, pempek @200, sate ayam, zuppa soup @100, es krim 3 galon",
-      "Dekor catering: buffet, dessert & VIP, initial nama",
-      "Pelaminan adat 1 set + bunga, gazebo, standing flower",
-      "Rias & busana akad + resepsi: pendamping 2, pagar ayu 4, among tamu 6",
-      "Dokumentasi: album 10 sheet, video. MC akad + resepsi. Organ tunggal, sound & penyanyi",
+      "Buffet utama 700 porsi (Menu B / C)",
+      "Gubukan: bakso malang, siomay, pempek @200 porsi, sate ayam + lontong & zuppa soup @100 porsi, es krim 3 galon",
+      "Dekor catering: buffet & dessert utama, VIP + pembatas, 2 huruf inisial nama",
+      "Pelaminan 1 set sesuai adat + bunga, karpet & gazebo jalan, standing flower 3 pasang, mini garden (jika perlu)",
+      "Rias akad, rias & busana resepsi: pendamping (orang tua) 2 pasang, pagar ayu 4 orang, among tamu 6 pasang",
+      "Perlengkapan: kotak angpau 2, janur, umbul-umbul, spidol, buku tamu",
+      "Dokumentasi: album kolase 10 sheet, video shooting, master foto (Google Drive)",
+      "MC akad + resepsi",
+      "Organ tunggal + sound + penyanyi",
     ],
-    bonus: "Bonus: menu akad Lontong Cap Gomeh 100 porsi + undangan digital + backdrop photobooth",
+    bonus: "Bonus: buffet keluarga 100 porsi + menu akad Lontong Cap Gomeh 100 porsi + dekorasi meja penerima tamu",
   },
 ];
 
-const menuA = [
-  ["Nasi putih", "Nasi goreng", "Sup ayam kimlo", "Capcay", "Ayam rica-rica", "Beef teriyaki"],
-  ["Asinan Jakarta", "Kerupuk", "Aneka puding", "Snack", "Buah", "Soft drink & air mineral"],
-];
+const menu = (id: string, harga: string, a: string[], b: string[]) => ({ id, harga, cols: [a, b] });
 
 const menus = [
-  { id: "A", cols: menuA },
-  ...menuPackages.slice(1).map((m) => {
-    const all = m.sections.flatMap((s) => s.items);
-    const half = Math.ceil(all.length / 2);
-    return { id: m.id, cols: [all.slice(0, half), all.slice(half)] };
-  }),
+  menu("A", "Rp 55.000 / porsi",
+    ["Nasi putih", "Nasi goreng", "Sup ayam kimlo", "Capcay", "Ayam rica-rica", "Beef teriyaki", "Asinan Jakarta"],
+    ["Kerupuk", "Aneka puding", "Aneka snack", "Aneka buah", "Aneka soft drink", "Air mineral"]),
+  menu("B", "Rp 60.000 / porsi",
+    ["Nasi putih", "Nasi goreng spesial", "Sup kimlo", "Beef teriyaki", "Ayam tepung asam manis", "Sambal goreng krecek", "Cah baby buncis"],
+    ["Gado-gado pengantin", "Kerupuk", "Aneka puding", "Aneka snack", "Aneka buah", "Aneka soft drink", "Air mineral"]),
+  menu("C", "Rp 70.000 / porsi",
+    ["Nasi putih", "Nasi oriental", "Sup ayam", "Sapi lada hitam", "Ayam mentega", "Kakap / gurame / ayam manis", "Capcay seafood"],
+    ["Asinan Bogor", "Aneka puding", "Kerupuk", "Aneka snack", "Aneka buah", "Aneka soft drink", "Air mineral"]),
+  menu("D", "Rp 85.000 / porsi",
+    ["Nasi putih", "Nasi goreng spesial", "Sup iga", "Beef teriyaki", "Ayam suwir cabe hijau", "Udang goreng tempura", "Cah brokoli", "Mix salad"],
+    ["Kerupuk", "Aneka puding", "Aneka snack", "Aneka buah", "Aneka soft drink", "Aneka jus", "Air mineral"]),
 ];
 
-const gubukan = ["Soto Betawi", "Sate ayam", "Bakso Malang", "Siomay", "Pempek", "Zuppa soup", "Mie bakso", "Es krim"];
+const masakan: [string, string[]][] = [
+  ["Daging", ["Daging bola-bola", "Beef steak sayuran", "Daging rica-rica", "Dendeng kering balado", "Rolade daging", "Rendang", "Sambal goreng beef"]],
+  ["Ayam", ["Ayam suwir cabai hijau", "Ayam gulai kering", "Ayam rendang", "Ayam masak cabai hijau", "Ayam kuluyuk", "Ayam cah jamur", "Ayam asam padeh", "Ayam panggang bumbu Padang", "Ayam bumbu Bali", "Ayam bumbu rujak", "Ayam saus tiram"]],
+  ["Ikan", ["Kakap asam manis", "Kakap pesmol", "Kakap goreng panir", "Gurame asam manis", "Gurame acar kuning"]],
+  ["Udang", ["Udang balado kentang", "Udang goreng mentega", "Udang goreng tepung", "Udang asam manis", "Udang saus Padang", "Udang saus tiram", "Udang tempura"]],
+  ["Sup", ["Sup sayur kimlo", "Sup ayam jagung", "Sup iga", "Sup buntut", "Sup ayam bakso"]],
+  ["Sayuran", ["Cah jagung muda cabai hijau", "Baby buncis cah daging giling", "Cah kailan daging sapi", "Gado-gado", "Cah brokoli", "Smoked beef baby buncis"]],
+  ["Salad", ["Salad Bangkok", "Rujak pengantin", "Fruit salad / mix salad", "Asinan Bogor", "Asinan Jakarta", "Asinan pengantin"]],
+];
+
+const gubukan = [
+  "Aneka gorengan", "Aneka jajanan pasar", "Aneka bubur", "Aneka pasta", "Aneka salad", "Bakso Malang", "Batagor", "Bebek Peking",
+  "Chocolate fountain", "Dimsum", "D'crepes", "Empal gentong", "Es krim", "Dawet / podeng", "Kebab", "Kerak telor", "Kupat tahu",
+  "Kambing guling", "Lontong Cap Gomeh", "Laksa Jakarta", "Lontong sayur", "Mie bakso", "Martabak telor", "Martabak manis", "Mie kocok",
+  "Nasi gudeg", "Nasi timbel / nasi pecel", "Nasi rawon", "Pempek Palembang", "Rawon lengkap", "Soto Betawi", "Soto Kudus",
+  "Soto Lamongan / soto ayam", "Soto mie Bogor", "Steamboat", "Siomay Bandung", "Sate kambing + lontong", "Sate ayam + lontong",
+  "Sate Padang + ketupat", "Tahu gejrot", "Tekwan", "Tempura", "Zuppa soup", "Dan lain-lain",
+];
 
 const faq = [
   {
@@ -65,11 +88,11 @@ const faq = [
   },
   {
     q: "Apa saja yang bisa disesuaikan?",
-    a: "Harga mulai dari, bisa disesuaikan dengan budget Anda. Kirim detail dan budget lewat WhatsApp, kami susun bersama.",
+    a: "Harga di atas kisaran untuk area Depok dan bisa disesuaikan dengan budget Anda. Kirim detail dan budget lewat WhatsApp, kami susun bersama.",
   },
   {
     q: "Bagaimana kalau tanggal acara mundur?",
-    a: "Kabari kami lewat WhatsApp secepatnya, kami cek ketersediaan tanggal barunya. Perubahan dan tambahan order dikonfirmasi paling lambat H-14.",
+    a: "Kabari kami lewat WhatsApp secepatnya, kami cek ketersediaan tanggal barunya. Batas perubahan mengikuti MoU.",
   },
 ];
 
@@ -88,7 +111,7 @@ export function PaketHarga() {
           <h1 className="hm-h1 hm-h1-xl">Paket &amp; harga</h1>
           <div className="hm-spacer" aria-hidden="true" />
           <p className="hm-sub-hero">
-            Dua paket lengkap untuk resepsi dan akad. Harga mulai dari, bisa disesuaikan dengan budget Anda
+            Dua paket lengkap untuk resepsi dan akad. Kisaran harga area Depok, bisa disesuaikan dengan budget Anda
           </p>
         </div>
       </section>
@@ -104,7 +127,7 @@ export function PaketHarga() {
                   <h2 className="hm-h-md">{p.name}</h2>
                   <p className="hm-paket-porsi">{p.porsi}</p>
                   <div className="hm-harga">
-                    <p className="hm-paket-porsi">Mulai dari</p>
+                    <p className="hm-paket-porsi">Kisaran harga, area Depok</p>
                     <p className="hm-price">{p.price}</p>
                     <p className="hm-paket-porsi">Bisa disesuaikan dengan budget Anda</p>
                   </div>
@@ -144,6 +167,19 @@ export function PaketHarga() {
           ))}
         </div>
         <MenuTabs menus={menus} />
+        <div className="hm-masakan">
+          <h3 className="hm-h-sm">Pilihan masakan</h3>
+          <div className="hm-masakan-grid">
+            {masakan.map(([judul, items]) => (
+              <div key={judul}>
+                <h4>{judul}</h4>
+                <ul>
+                  {items.map((m) => <li key={m}>{m}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
         <div className="hm-gubukan">
           <h3 className="hm-h-sm">Gubukan (live station)</h3>
           <ul className="hm-chips">

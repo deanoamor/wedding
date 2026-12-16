@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-export function MenuTabs({ menus }: { menus: { id: string; cols: string[][] }[] }) {
+export function MenuTabs({ menus }: { menus: { id: string; harga?: string; cols: string[][] }[] }) {
   const [active, setActive] = useState(menus[0].id);
   const current = menus.find((m) => m.id === active) ?? menus[0];
   return (
@@ -21,6 +21,11 @@ export function MenuTabs({ menus }: { menus: { id: string; cols: string[][] }[] 
           </button>
         ))}
       </div>
+      {current.harga && (
+        <p className="hm-menu-harga">
+          <span>{current.harga.replace(" / porsi", "")}</span> / porsi
+        </p>
+      )}
       <div className="hm-menu-cols" role="tabpanel">
         {current.cols.map((col, i) => (
           <ul key={i}>

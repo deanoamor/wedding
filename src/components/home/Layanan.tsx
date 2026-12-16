@@ -3,14 +3,14 @@ import Link from "next/link";
 import { Btn, CtaSection, SiteFooter, SiteHeader } from "./shared";
 
 const layanan = [
-  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", p: "Mulai Rp 6.500.000", img: "tile-wo", slug: "wedding-organizer" },
+  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", p: "Rp 5–10 juta", img: "tile-wo", slug: "wedding-organizer" },
   { n: "Catering & Gubukan", d: "Prasmanan halal + live station", p: "Mulai Rp 55.000 / porsi", img: "tile-catering", slug: "catering-gubukan" },
-  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", p: "Mulai Rp 12.000.000", img: "tile-dekor", slug: "dekorasi-pelaminan" },
-  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", p: "Mulai Rp 8.000.000", img: "tile-rias", slug: "rias-busana-pengantin" },
-  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", p: "Mulai Rp 7.500.000", img: "tile-dok", slug: "dokumentasi-foto-video" },
-  { n: "MC & Hiburan", d: "MC, organ tunggal, penyanyi", p: "Mulai Rp 5.000.000", img: "tile-mc", slug: "mc-hiburan" },
-  { n: "Sewa Tenda", d: "Tenda untuk acara di rumah", p: "Harga sesuai ukuran", img: "tile-tenda", slug: "sewa-tenda" },
-  { n: "Undangan Digital", d: "8 desain, link per tamu", p: "Mulai Rp 250.000", img: "tile-undangan", slug: "undangan-digital" },
+  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", p: "Mulai Rp 15 juta", img: "tile-dekor", slug: "dekorasi-pelaminan" },
+  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", p: "Mulai Rp 6.000.000", img: "tile-rias", slug: "rias-busana-pengantin" },
+  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", p: "Mulai Rp 2.000.000", img: "tile-dok", slug: "dokumentasi-foto-video" },
+  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", p: "Mulai Rp 3.000.000", img: "tile-mc", slug: "mc-hiburan" },
+  { n: "Sewa Tenda", d: "Tenda untuk acara di rumah", p: "Rp 60.000 / m²", img: "tile-tenda", slug: "sewa-tenda" },
+  { n: "Undangan Digital", d: "8 desain, link per tamu", p: "Rp 200.000", img: "tile-undangan", slug: "undangan-digital" },
 ];
 
 export function Layanan() {

@@ -57,11 +57,16 @@ export function LayananDetail({ l }: { l: D }) {
         <div className="hm-hcard">
           <p className="hm-hlabel">Harga</p>
           <p className="hm-hval">{l.harga}</p>
+          {l.hargaList && (
+            <ul className="hm-hlist">
+              {l.hargaList.map((h) => <li key={h}>{h}</li>)}
+            </ul>
+          )}
           <p className="hm-hket">Bisa disesuaikan dengan kebutuhan dan budget Anda.</p>
         </div>
         <div className="hm-hcard">
           <p className="hm-hlabel">Satuan atau paket</p>
-          <p className="hm-hket hm-hket-w">Bisa dipesan satuan, atau lebih hemat dalam Paket Favorite / Exclusive.</p>
+          <p className="hm-hket hm-hket-w">{l.satuan ?? "Bisa dipesan satuan, atau lebih hemat dalam Paket Favorite / Exclusive."}</p>
           <Btn href="/paket-harga" variant="line" external={false}>Lihat paket &amp; harga →</Btn>
         </div>
       </section>

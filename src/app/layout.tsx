@@ -23,7 +23,7 @@ const libreBodoni = Libre_Bodoni({ variable: "--font-libre-bodoni", subsets: ["l
 const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 const description =
-  "Boenda Ida Wedding melayani pernikahan adat Minang, Sunda, Jawa, dan Betawi di Depok sejak 2011. Paket lengkap: WO, katering prasmanan, dekorasi pelaminan, rias busana adat, dokumentasi, dan MC.";
+  "Boenda Ida Wedding melayani pernikahan adat Sunda, Betawi, Jawa, Padang, Batak, Mandailing, Aceh, dan nasional di Depok sejak 2011. Paket lengkap: WO, katering prasmanan, dekorasi pelaminan, rias busana adat, dokumentasi, dan MC.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

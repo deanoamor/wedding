@@ -7,7 +7,7 @@ const i = (n: string) => `/images/home/${n}.jpg`;
 // Judul, lokasi, dan foto dari Figma. Tag adat & layanan diturunkan dari judulnya.
 const fotos: Foto[] = [
   { title: "Pelaminan Sunda", loc: "Gedung Wanita", img: i("tile-dekor"), adat: "Sunda", layanan: "Dekorasi" },
-  { title: "Akad adat Minang", loc: "Rumah, Tapos", img: i("tile-rias"), adat: "Minang", layanan: "Rias & Busana" },
+  { title: "Akad adat Padang", loc: "Rumah, Tapos", img: i("tile-rias"), adat: "Padang", layanan: "Rias & Busana" },
   { title: "Tenda dekorasi", loc: "Rumah, Cimanggis", img: i("tile-tenda"), adat: "Umum", layanan: "Dekorasi" },
   { title: "Hiburan tari", loc: "Bagas Raya", img: i("tile-mc"), adat: "Umum", layanan: "Hiburan" },
   { title: "Gubukan & prasmanan", loc: "Gedung Wanita", img: i("tile-catering"), adat: "Umum", layanan: "Catering" },

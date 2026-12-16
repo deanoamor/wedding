@@ -513,3 +513,17 @@
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: hidden; }
+
+/* Rincian harga layanan & harga per menu */
+.hm-hlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 14px; line-height: 20px; }
+.hm-menu-harga { margin: 0; display: flex; align-items: baseline; gap: 8px; font-size: 16px; line-height: 24px; color: rgb(0 0 0 / .6); }
+.hm-menu-harga span { font-family: var(--font-libre-bodoni), serif; font-size: 40px; line-height: 48px; color: var(--dark); }
+@media (max-width: 900px) { .hm-menu-harga { font-size: 14px; } .hm-menu-harga span { font-size: 28px; line-height: 36px; } }
+
+/* Pilihan masakan (halaman paket) */
+.hm-masakan { width: 100%; max-width: 1280px; display: grid; gap: 24px; text-align: center; }
+.hm-masakan-grid { columns: 4; column-gap: 32px; text-align: left; }
+.hm-masakan-grid > div { break-inside: avoid; margin-bottom: 32px; }
+.hm-masakan-grid h4 { margin: 0 0 8px; font-size: 16px; line-height: 24px; font-weight: 600; }
+.hm-masakan-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; line-height: 20px; }
+@media (max-width: 900px) { .hm-masakan-grid { columns: 2; column-gap: 16px; } }

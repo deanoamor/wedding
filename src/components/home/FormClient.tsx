@@ -6,8 +6,8 @@ import { WA_BASE } from "./shared";
 const PAKET = ["Favorite", "Exclusive", "Belum tahu"];
 const LOKASI = ["Rumah", "Gedung"];
 const TAMU = ["< 300", "300–500", "500–800", "> 800 orang"];
-const ADAT = ["Sunda", "Jawa", "Minang", "Betawi", "Nasional/modern", "Lainnya"];
-const BUDGET = ["< Rp 40 jt", "Rp 40–60 jt", "Rp 60–80 jt", "> Rp 80 jt", "Belum tahu"];
+const ADAT = ["Sunda", "Betawi", "Jawa", "Padang", "Batak", "Mandailing/Tapanuli", "Aceh", "Nasional/modern", "Lainnya"];
+const BUDGET = ["< Rp 55 jt", "Rp 55–60 jt", "Rp 60–75 jt", "Rp 75–80 jt", "> Rp 80 jt", "Belum tahu"];
 
 function Chips({
   label,

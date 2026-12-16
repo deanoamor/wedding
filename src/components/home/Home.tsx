@@ -15,24 +15,24 @@ const pakets = [
     name: "Paket Favorite",
     porsi: "500 porsi (± 250 undangan)",
     lines: [
-      "400 buffet utama + 100 buffet keluarga",
+      "Buffet 400 porsi (Menu A) + 100 porsi keluarga",
       "Gubukan: bakso, siomay, es krim",
       "Pelaminan adat, rias & busana akad + resepsi",
-      "Dokumentasi, MC + bonus undangan digital",
+      "Dokumentasi, MC + bonus menu akad soto ayam",
     ],
-    price: "Rp 38.500.000",
+    price: "Rp 55–60 juta",
     img: "/images/home/paket-favorite.jpg",
   },
   {
     name: "Paket Exclusive",
     porsi: "800 porsi (± 400 undangan)",
     lines: [
-      "700 buffet utama + 100 buffet keluarga",
+      "Buffet 700 porsi (Menu B/C) + 100 porsi keluarga",
       "Gubukan: bakso malang, pempek, sate, zuppa",
       "Pelaminan, rias, dokumentasi, MC + organ tunggal",
-      "Bonus menu akad Lontong Cap Gomeh + undangan digital",
+      "Bonus menu akad Lontong Cap Gomeh 100 porsi",
     ],
-    price: "Rp 62.000.000",
+    price: "Rp 75–80 juta",
     img: "/images/home/paket-exclusive.jpg",
   },
 ];
@@ -43,7 +43,7 @@ const layanan = [
   { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", img: "/images/home/tile-dekor.jpg" },
   { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", img: "/images/home/tile-rias.jpg" },
   { n: "Dokumentasi Foto & Video", d: "Album, video, file master", img: "/images/home/tile-dok.jpg" },
-  { n: "MC & Hiburan", d: "MC, organ tunggal, penyanyi", img: "/images/home/tile-mc.jpg" },
+  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", img: "/images/home/tile-mc.jpg" },
   { n: "Sewa Tenda", d: "Tenda untuk acara di rumah", img: "/images/home/tile-tenda.jpg" },
   { n: "Undangan Digital", d: "8 desain, link per tamu", img: "/images/home/tile-undangan.jpg" },
 ];
@@ -83,9 +83,9 @@ const testi = [
 const langkah = [
   ["Chat WhatsApp", "Cek tanggal & tanya paket"],
   ["Konsultasi", "Ketemu di kantor/galeri atau online"],
-  ["DP 30%", "Min. Rp 3.000.000, tanggal terkunci"],
-  ["H-14", "Batas perubahan & tambahan"],
-  ["H-7", "Pelunasan 70%"],
+  ["DP & MoU", "Tanda jadi, tanggal terkunci"],
+  ["Persiapan", "Finalisasi detail, perubahan & tambahan"],
+  ["Pelunasan", "Sebelum hari-H, sesuai MoU"],
 ];
 
 export function Home() {
@@ -110,7 +110,7 @@ export function Home() {
         <h2 className="hm-h-xl">Satu tim, dari akad<br />sampai resepsi</h2>
         <p className="hm-lead">
           Catering halal, dekorasi, rias &amp; busana, dokumentasi sampai tenda, diurus satu tim sendiri.
-          Berpengalaman adat Sunda, Jawa, Minang, dan Betawi.
+          Berpengalaman adat Sunda, Betawi, Jawa, Padang, Batak, Mandailing/Tapanuli, Aceh, dan nasional.
         </p>
         <hr className="hm-rule" />
         <dl className="hm-facts">
@@ -127,7 +127,7 @@ export function Home() {
       <section className="hm-sec hm-dark" id="paket">
         <div className="hm-head">
           <h2 className="hm-h-lg">Paket pernikahan</h2>
-          <p className="hm-sub hm-sub-dark">Harga mulai dari, bisa disesuaikan dengan budget Anda</p>
+          <p className="hm-sub hm-sub-dark">Kisaran harga area Depok, bisa disesuaikan dengan budget Anda</p>
         </div>
         <div className="hm-paket">
           {pakets.map((p) => (
@@ -143,7 +143,7 @@ export function Home() {
                 <hr className="hm-rule-light" />
                 <div className="hm-paket-bottom">
                   <div>
-                    <p className="hm-paket-porsi">Mulai dari</p>
+                    <p className="hm-paket-porsi">Kisaran harga</p>
                     <p className="hm-price">{p.price}</p>
                   </div>
                   <Btn href={waPaket(p.name)}>Tanya paket</Btn>
