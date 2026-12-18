@@ -20,7 +20,7 @@ export const layananList: LayananDetail[] = [
   {
     slug: "wedding-organizer",
     nama: "Wedding Organizer",
-    tile: "tile-wo",
+    tile: "f-kirab",
     title: "Wedding Organizer di Depok",
     sub: "Kami koordinasikan semuanya, dari persiapan sampai acara selesai, supaya keluarga bisa menikmati hari-H",
     harga: "Rp 5–10 juta",
@@ -36,7 +36,7 @@ export const layananList: LayananDetail[] = [
       "Penanggung jawab acara",
       "Mengatur dokumentasi",
     ],
-    fotos: ["tile-wo", "tile-rias", "tile-dekor", "tile-mc"],
+    fotos: ["f-kirab", "f-escort", "f-prosesi", "f-tari"],
     faq: [
       { q: "Berapa orang tim WO yang bertugas?", a: "5 orang staf, termasuk penanggung jawab acara." },
       { q: "Bisa pesan WO saja?", a: "Bisa ditanyakan, tapi tidak kami sarankan. WO bekerja paling baik kalau satu paket dengan dekorasi, catering, dan layanan kami yang lain." },
@@ -47,7 +47,7 @@ export const layananList: LayananDetail[] = [
   {
     slug: "catering-gubukan",
     nama: "Catering & Gubukan",
-    tile: "tile-catering",
+    tile: "f-food-tile",
     title: "Catering Pernikahan di Depok",
     sub: "Prasmanan halal dengan 4 pilihan menu, dessert, dan gubukan. Patokan: 500 porsi untuk ± 250 undangan.",
     harga: "Mulai Rp 55.000 / porsi",
@@ -58,7 +58,7 @@ export const layananList: LayananDetail[] = [
       "Gubukan",
       "Sarapan pagi",
     ],
-    fotos: ["tile-catering", "tile-dekor", "tile-wo", "tile-mc"],
+    fotos: ["f-buffet", "f-food-tile", "f-food-1", "f-food-3"],
     faq: [
       { q: "500 porsi untuk berapa undangan?", a: "Patokan kami: 1 undangan = 2 orang, jadi 500 porsi cukup untuk ± 250 undangan." },
       { q: "Menunya bisa dipilih?", a: "Bisa. Ada Menu A, B, C, dan D dengan isi dan harga per porsi yang berbeda. Minta brosurnya lewat WhatsApp." },
@@ -69,7 +69,7 @@ export const layananList: LayananDetail[] = [
   {
     slug: "dekorasi-pelaminan",
     nama: "Dekorasi Pelaminan",
-    tile: "tile-dekor",
+    tile: "f-pelaminan",
     title: "Dekorasi Pelaminan di Depok",
     sub: "Dekorasi pelaminan adat atau nasional, untuk acara di rumah maupun di gedung.",
     harga: "Mulai Rp 15 juta",
@@ -90,7 +90,7 @@ export const layananList: LayananDetail[] = [
       "Gazebo",
       "Pergola jalan",
     ],
-    fotos: ["tile-dekor", "tile-tenda", "tile-rias", "tile-wo"],
+    fotos: ["f-pelaminan", "f-gate", "f-kursi", "f-buffet"],
     faq: [
       { q: "Apa bedanya dekorasi rumah dan gedung?", a: "Item dan skalanya menyesuaikan lokasi. Kirim lokasi acara Anda lewat WhatsApp, kami kirimkan daftar lengkapnya." },
       { q: "Adat apa saja yang tersedia?", a: "Sunda, Betawi, Jawa, Padang, Batak, Mandailing/Tapanuli, Aceh, dan nasional." },
@@ -101,13 +101,13 @@ export const layananList: LayananDetail[] = [
   {
     slug: "rias-busana-pengantin",
     nama: "Rias & Busana Pengantin",
-    tile: "tile-rias",
+    tile: "f-rias",
     title: "Rias & Busana Pengantin Adat",
     sub: "Rias dan busana untuk pengantin, ibu hajat, pagar ayu, dan among tamu.",
     harga: "Mulai Rp 6.000.000",
     hargaList: ["Pengantin saja + busana · Rp 6.000.000", "Paket lengkap + busana · Rp 8.500.000", "Tambahan rias pagar ayu & among tamu · Rp 2.500.000"],
     poin: ["Pengantin", "Ibu hajat", "Pagar ayu", "Among tamu"],
-    fotos: ["tile-rias", "tile-dok", "tile-wo", "tile-dekor"],
+    fotos: ["f-rias", "f-tentang", "f-sunda", "f-jawa"],
     faq: [
       { q: "Sudah termasuk busana?", a: "Sudah. Harga rias pengantin dan paket lengkap termasuk busana." },
       { q: "Adat apa saja yang tersedia?", a: "Tanyakan adat Anda lewat WhatsApp, kami kirimkan pilihan rias dan busananya." },
@@ -118,14 +118,14 @@ export const layananList: LayananDetail[] = [
   {
     slug: "dokumentasi-foto-video",
     nama: "Dokumentasi Foto & Video",
-    tile: "tile-dok",
+    tile: "f-detail",
     title: "Dokumentasi Foto & Video Pernikahan",
     titleSmall: true,
     sub: "Foto dan video hari pernikahan Anda, lengkap dengan album, video cinematic, dan softcopy.",
     harga: "Mulai Rp 2.000.000",
     hargaList: ["Foto saja · Rp 2.000.000", "Foto + video · Rp 3.500.000"],
     poin: ["Foto", "Video", "Album", "Kolase", "Video cinematic", "File softcopy"],
-    fotos: ["tile-dok", "tile-rias", "tile-mc", "tile-dekor"],
+    fotos: ["f-detail", "f-akad", "f-maroon", "f-kiss"],
     faq: [
       { q: "Bisa foto saja tanpa video?", a: "Bisa. Foto saja Rp 2.000.000, foto + video Rp 3.500.000." },
       { q: "Kapan hasilnya jadi?", a: "Waktu pengerjaan kami informasikan saat pemesanan." },
@@ -136,13 +136,13 @@ export const layananList: LayananDetail[] = [
   {
     slug: "mc-hiburan",
     nama: "Musik & Hiburan",
-    tile: "tile-mc",
+    tile: "f-organ",
     title: "Musik & Hiburan Pernikahan",
     sub: "Organ tunggal, band, atau campursari, lengkap dengan penyanyi dan sound system.",
     harga: "Mulai Rp 3.000.000",
     hargaList: ["Organ tunggal dangdut · Rp 3.000.000", "Organ tunggal pop · Rp 3.500.000", "Organ tunggal all round · Rp 3.500.000", "Band · ± Rp 6.000.000", "Campursari · Rp 5–15 juta, tergantung ukuran"],
     poin: ["Penyanyi", "Pemain musik", "Sound system", "Operator sound"],
-    fotos: ["tile-mc", "tile-wo", "tile-dok", "tile-tenda"],
+    fotos: ["f-organ", "f-mc", "f-tari", "f-prosesi"],
     faq: [
       { q: "Pilihan musiknya apa saja?", a: "Organ tunggal (dangdut, pop, atau all round), band, dan campursari." },
       { q: "Bisa request lagu?", a: "Kirim daftar lagu Anda sebelum acara, kami koordinasikan dengan pemain musiknya." },
@@ -158,7 +158,7 @@ export const layananList: LayananDetail[] = [
     sub: "Tenda dekorasi untuk acara di rumah, ukurannya menyesuaikan halaman Anda.",
     harga: "Rp 60.000 / m²",
     poin: ["Tenda dekorasi", "Ukuran menyesuaikan lokasi"],
-    fotos: ["tile-tenda", "tile-dekor", "tile-catering", "tile-wo"],
+    fotos: ["tile-tenda", "f-pelaminan", "f-buffet", "f-gate"],
     faq: [
       { q: "Harganya dihitung bagaimana?", a: "Per meter persegi, Rp 60.000 / m². Misalnya tenda 100 m² = Rp 6.000.000." },
       { q: "Perlu survei lokasi dulu?", a: "Kirim foto dan ukuran halaman lewat WhatsApp, kami bantu tentukan ukuran tendanya." },
@@ -175,7 +175,7 @@ export const layananList: LayananDetail[] = [
     harga: "Rp 200.000",
     hargaList: ["Undangan digital · Rp 200.000", "Buku tamu digital (petugas + tablet) · Rp 1.000.000"],
     poin: ["8 pilihan desain", "Link pribadi untuk tiap tamu", "Ucapan & RSVP online", "Amplop digital & musik latar"],
-    fotos: ["tile-undangan", "tile-rias", "tile-dok", "tile-wo"],
+    fotos: ["tile-undangan", "f-undangan-1", "f-undangan-2", "f-undangan-3"],
     faq: [
       { q: "Berapa lama jadinya?", a: "Waktu pengerjaan kami informasikan saat pemesanan." },
       { q: "Bisa ganti foto dan teks sendiri?", a: "Bisa. Kirim foto dan teks yang Anda inginkan, kami masukkan ke desain pilihan Anda." },

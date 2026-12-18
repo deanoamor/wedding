@@ -73,7 +73,7 @@ export function GaleriGrid({ fotos }: { fotos: Foto[] }) {
       <div className="hm-bar">
         <div className="hm-fields">
           <Field label="Adat" value={adat} onChange={setAdat} options={uniq((f) => f.adat)} allLabel="Semua adat" />
-          <Field label="Venue" value={venue} onChange={setVenue} options={uniq((f) => f.loc)} allLabel="Semua venue" />
+          {fotos.some((f) => f.loc) && <Field label="Venue" value={venue} onChange={setVenue} options={uniq((f) => f.loc)} allLabel="Semua venue" />}
           <Field label="Layanan" value={layanan} onChange={setLayanan} options={uniq((f) => f.layanan)} allLabel="Semua layanan" />
         </div>
         <div className="hm-hasil">
@@ -93,7 +93,7 @@ export function GaleriGrid({ fotos }: { fotos: Foto[] }) {
               </div>
               <figcaption>
                 <h2>{f.title}</h2>
-                <p>{f.loc}</p>
+                {f.loc && <p>{f.loc}</p>}
               </figcaption>
             </figure>
           ))}

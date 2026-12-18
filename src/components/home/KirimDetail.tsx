@@ -6,7 +6,7 @@ export function KirimDetail() {
   return (
     <div className="hm">
       <section className="hm-hero hm-hero-sub hm-hero-form">
-        <Image src="/images/home/hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
+        <Image src="/images/home/f-hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
         <div className="hm-hero-shade hm-hero-shade-sub" />
         <SiteHeader />
         <div className="hm-hero-body hm-sub-body">

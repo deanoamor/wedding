@@ -3,12 +3,12 @@ import Link from "next/link";
 import { Btn, CtaSection, SiteFooter, SiteHeader } from "./shared";
 
 const layanan = [
-  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", p: "Rp 5–10 juta", img: "tile-wo", slug: "wedding-organizer" },
-  { n: "Catering & Gubukan", d: "Prasmanan halal + live station", p: "Mulai Rp 55.000 / porsi", img: "tile-catering", slug: "catering-gubukan" },
-  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", p: "Mulai Rp 15 juta", img: "tile-dekor", slug: "dekorasi-pelaminan" },
-  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", p: "Mulai Rp 6.000.000", img: "tile-rias", slug: "rias-busana-pengantin" },
-  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", p: "Mulai Rp 2.000.000", img: "tile-dok", slug: "dokumentasi-foto-video" },
-  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", p: "Mulai Rp 3.000.000", img: "tile-mc", slug: "mc-hiburan" },
+  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", p: "Rp 5–10 juta", img: "f-kirab", slug: "wedding-organizer" },
+  { n: "Catering & Gubukan", d: "Prasmanan halal + live station", p: "Mulai Rp 55.000 / porsi", img: "f-food-tile", slug: "catering-gubukan" },
+  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", p: "Mulai Rp 15 juta", img: "f-pelaminan", slug: "dekorasi-pelaminan" },
+  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", p: "Mulai Rp 6.000.000", img: "f-rias", slug: "rias-busana-pengantin" },
+  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", p: "Mulai Rp 2.000.000", img: "f-detail", slug: "dokumentasi-foto-video" },
+  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", p: "Mulai Rp 3.000.000", img: "f-organ", slug: "mc-hiburan" },
   { n: "Sewa Tenda", d: "Tenda untuk acara di rumah", p: "Rp 60.000 / m²", img: "tile-tenda", slug: "sewa-tenda" },
   { n: "Undangan Digital", d: "8 desain, link per tamu", p: "Rp 200.000", img: "tile-undangan", slug: "undangan-digital" },
 ];
@@ -17,7 +17,7 @@ export function Layanan() {
   return (
     <div className="hm">
       <section className="hm-hero hm-hero-sub hm-hero-layanan">
-        <Image src="/images/home/hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
+        <Image src="/images/home/f-hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
         <div className="hm-hero-shade hm-hero-shade-sub" />
         <SiteHeader />
         <div className="hm-hero-body hm-sub-body">

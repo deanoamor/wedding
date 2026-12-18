@@ -79,7 +79,7 @@ export function CtaSection({
   return (
     <section className="hm-sec hm-cta-sec">
       <div className="hm-banner hm-cta">
-        <Image src="/images/home/cta.jpg" alt="" fill sizes="(max-width: 900px) 100vw, 1280px" className="hm-cover" />
+        <Image src="/images/home/f-cta.jpg" alt="" fill sizes="(max-width: 900px) 100vw, 1280px" className="hm-cover" />
         <div className="hm-banner-shade" />
         <h2 className="hm-h-lg">{title}</h2>
         <p>{sub}</p>
@@ -129,5 +129,15 @@ export function SiteFooter() {
       <p className="hm-copy">© 2027 Boenda Ida Wedding</p>
       <p className="hm-wordmark" aria-hidden="true">Boenda Ida</p>
     </footer>
+  );
+}
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export function CinematicVideo() {
+  return (
+    <video className="hm-video" controls playsInline preload="none" poster={`${BASE}/videos/cinematic-poster.jpg`} aria-label="Video cinematic pernikahan">
+      <source src={`${BASE}/videos/cinematic.mp4`} type="video/mp4" />
+    </video>
   );
 }

@@ -8,7 +8,7 @@ const pakets = [
     name: "Paket Favorite",
     porsi: "500 porsi (± 250 undangan)",
     price: "Rp 55–60 juta",
-    img: "/images/home/paket-favorite-2.jpg",
+    img: "/images/home/f-paket-fav-2.jpg",
     rows: [
       "Buffet utama 400 porsi (Menu A)",
       "Gubukan: bakso 150 porsi, siomay 150 porsi, es krim 2 galon",
@@ -25,7 +25,7 @@ const pakets = [
     name: "Paket Exclusive",
     porsi: "800 porsi (± 400 undangan)",
     price: "Rp 75–80 juta",
-    img: "/images/home/paket-exclusive-2.jpg",
+    img: "/images/home/f-paket-exc-2.jpg",
     rows: [
       "Buffet utama 700 porsi (Menu B / C)",
       "Gubukan: bakso malang, siomay, pempek @200 porsi, sate ayam + lontong & zuppa soup @100 porsi, es krim 3 galon",
@@ -96,14 +96,14 @@ const faq = [
   },
 ];
 
-const hidangan = ["/images/home/hid-1.jpg", "/images/home/hid-2.jpg", "/images/home/hid-3.jpg"];
-const hidanganAlt = ["Prasmanan", "Sate ayam", "Hidangan Indonesia"];
+const hidangan = ["/images/home/f-food-1.jpg", "/images/home/f-food-2.jpg", "/images/home/f-food-3.jpg"];
+const hidanganAlt = ["Prasmanan", "Lauk prasmanan di pemanas saji", "Asinan dengan kerupuk merah"];
 
 export function PaketHarga() {
   return (
     <div className="hm">
       <section className="hm-hero hm-hero-sub">
-        <Image src="/images/home/hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
+        <Image src="/images/home/f-hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
         <div className="hm-hero-shade hm-hero-shade-sub" />
         <SiteHeader />
         <div className="hm-hero-body hm-sub-body">

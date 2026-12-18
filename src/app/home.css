@@ -41,8 +41,13 @@
 
 /* Hero */
 .hm-hero { position: relative; height: 100vh; height: 100svh; min-height: 640px; display: flex; flex-direction: column; justify-content: space-between; align-items: center; overflow: hidden; color: #fff; }
+.hm-hero { padding-top: 108px; }
+.hm-hero-body { margin-top: auto; }
 .hm-hero-shade { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20,16,12,0) 45%, rgba(20,16,12,.85) 100%); }
-.hm-header { position: relative; z-index: 2; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 24px 64px; background: linear-gradient(to bottom, rgba(20,16,12,.7), rgba(20,16,12,.45) 55%, rgba(20,16,12,0)); backdrop-filter: blur(20px); }
+.hm-header { position: fixed; top: 0; left: 0; z-index: 50; transition: padding .25s ease, background-color .25s ease; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 24px 64px; background: linear-gradient(to bottom, rgba(20,16,12,.7), rgba(20,16,12,.45) 55%, rgba(20,16,12,0)); backdrop-filter: blur(20px); }
+/* Setelah di-scroll, header jadi solid supaya teks tetap terbaca di atas section terang. */
+.hm-scrolled .hm-header { padding-top: 16px; padding-bottom: 16px; background: var(--dark); box-shadow: 0 8px 24px rgba(20,16,12,.18); }
+.hm section[id], .hm footer[id] { scroll-margin-top: 92px; }
 .hm-header-l, .hm-header-r { display: flex; align-items: center; gap: 24px; }
 .hm-header-r { gap: 32px; }
 .hm-logo { width: 60px; height: 60px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; }
@@ -82,6 +87,7 @@
 .hm-tile p { font-size: 16px; line-height: 22px; color: var(--muted); }
 
 /* Galeri */
+.hm-video { width: 100%; max-width: 1280px; aspect-ratio: 16 / 9; height: auto; background: var(--dark); object-fit: cover; }
 .hm-gal { width: 100%; max-width: 1280px; display: flex; flex-direction: column; gap: 16px; }
 .hm-gal-row { display: flex; gap: 16px; }
 .hm-gal-i { position: relative; height: 435px; overflow: hidden; }
@@ -111,7 +117,7 @@
 .hm-testi { gap: 16px; }
 .hm-banner { position: relative; width: 100%; max-width: 1280px; min-height: 513px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 24px; padding: 48px; color: #fff; text-align: center; overflow: hidden; }
 /* Testimoni: kartu menumpuk, kartu berikutnya menimpa saat di-scroll */
-.hm-testi .hm-banner { position: sticky; top: 32px; }
+.hm-testi .hm-banner { position: sticky; top: 108px; }
 .hm-testi .hm-banner:nth-child(2) { box-shadow: 0 -12px 32px rgba(20,16,12,.18); }
 .hm-testi .hm-banner:nth-child(3) { box-shadow: 0 -12px 32px rgba(20,16,12,.18); }
 .hm-banner-shade { position: absolute; inset: 0; background: rgba(20,16,12,.66); }
@@ -162,9 +168,11 @@
 .hm-h-sm { font-family: var(--font-libre-bodoni), Georgia, serif; font-weight: 400; font-size: 32px; line-height: 40px; }
 
 .hm-paket-tall .hm-paket-card { min-height: 1019px; }
-.hm-paket-shade-tall { background: linear-gradient(to bottom, rgba(20,16,12,0) 0%, rgba(20,16,12,.3) 15%, rgba(20,16,12,.85) 26%, rgba(20,16,12,.9) 45%, rgba(20,16,12,.96) 100%); }
-.hm-paket-isi { justify-content: space-between; margin-top: 0; }
-.hm-paket-top { margin-top: auto; display: flex; flex-direction: column; gap: 16px; }
+.hm-paket-tall .hm-paket-card { background: rgb(34,27,22); }
+.hm-paket-tall .hm-paket-card > img { height: 660px !important; object-position: center 35%; }
+.hm-paket-shade-tall { background: linear-gradient(to bottom, rgba(34,27,22,0) 260px, rgba(34,27,22,0.04) 320px, rgba(34,27,22,0.13) 379px, rgba(34,27,22,0.3) 439px, rgba(34,27,22,0.52) 499px, rgba(34,27,22,0.72) 547px, rgba(34,27,22,0.88) 594px, rgba(34,27,22,0.97) 630px, rgba(34,27,22,1) 658px); }
+.hm-paket-isi { justify-content: space-between; margin-top: 0; padding-top: 440px; }
+.hm-paket-top { display: flex; flex-direction: column; gap: 16px; }
 .hm-harga { display: flex; flex-direction: column; gap: 4px; }
 .hm-daftar { display: flex; flex-direction: column; font-size: 16px; line-height: 22px; }
 .hm-daftar li { padding-top: 8px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.2); }
@@ -316,7 +324,8 @@
 
   /* Header */
   .hm-header { padding: 16px 24px; backdrop-filter: none; }
-  .hm-header:has(.hm-mmenu) { z-index: 50; }
+  .hm-scrolled .hm-header { padding-top: 12px; padding-bottom: 12px; }
+  .hm-hero { padding-top: 80px; }
   .hm-nav, .hm-nav-contact, .hm-header-r { display: none; }
   .hm-header-l { gap: 0; }
   .hm-logo { width: 48px; height: 48px; }
@@ -353,7 +362,10 @@
   .hm-head { gap: 12px; }
   .hm-paket, .hm-hid-top, .hm-steps, .hm-foot-top { flex-direction: column; }
   .hm-paket { gap: 24px; }
-  .hm-paket-card, .hm-paket-tall .hm-paket-card { min-height: 0; padding-top: 160px; }
+  .hm-paket-card { min-height: 0; padding-top: 160px; }
+  .hm-paket-tall .hm-paket-card { min-height: 0; padding-top: 300px; }
+  .hm-paket-tall .hm-paket-card > img { height: 440px !important; }
+  .hm-paket-shade-tall { background: linear-gradient(to bottom, rgba(34,27,22,0) 190px, rgba(34,27,22,0.04) 227px, rgba(34,27,22,0.13) 264px, rgba(34,27,22,0.3) 302px, rgba(34,27,22,0.52) 339px, rgba(34,27,22,0.72) 369px, rgba(34,27,22,0.88) 398px, rgba(34,27,22,0.97) 421px, rgba(34,27,22,1) 438px); }
   .hm-paket-body, .hm-paket-isi { padding: 0 24px 24px; gap: 16px; }
   .hm-paket-top { gap: 16px; margin-top: 0; }
   .hm-paket-porsi, .hm-paket-body ul { font-size: 14px; line-height: 19px; }
@@ -385,6 +397,7 @@
   .hm-filter span:first-child { padding-bottom: 4px; border-bottom: 2px solid var(--ink); font-weight: 600; }
   .hm-gal { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .hm-gal-row { display: contents; }
+  .hm-gal .hm-video { grid-column: 1 / -1; }
   .hm .hm-gal-i { flex: none; width: auto; height: 224px; }
   .hm .hm-gal-r1-0 { grid-column: 1 / -1; height: 200px; }
 
@@ -402,7 +415,7 @@
   /* Testimoni */
   .hm-testi { gap: 16px; }
   .hm-banner { min-height: 0; padding: 24px; gap: 16px; }
-  .hm-testi .hm-banner { top: 16px; }
+  .hm-testi .hm-banner { top: 88px; }
   .hm-banner blockquote { font-size: 20px; line-height: 28px; }
   .hm-banner figcaption { font-size: 14px; line-height: 20px; }
   .hm-testi-two { flex-direction: column; gap: 32px; margin-top: 32px; }

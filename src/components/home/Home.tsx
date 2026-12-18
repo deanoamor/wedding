@@ -1,7 +1,6 @@
 import Image from "next/image";
 import {
-  Btn, CtaSection, SiteFooter, SiteHeader, waCheck, waPaket,
-} from "./shared";
+  Btn, CtaSection, SiteFooter, SiteHeader, waCheck, waPaket, CinematicVideo } from "./shared";
 
 const facts = [
   { v: "2011", l: "berdiri di Tapos, Depok" },
@@ -21,7 +20,7 @@ const pakets = [
       "Dokumentasi, MC + bonus menu akad soto ayam",
     ],
     price: "Rp 55–60 juta",
-    img: "/images/home/paket-favorite.jpg",
+    img: "/images/home/f-paket-fav.jpg",
   },
   {
     name: "Paket Exclusive",
@@ -33,33 +32,33 @@ const pakets = [
       "Bonus menu akad Lontong Cap Gomeh 100 porsi",
     ],
     price: "Rp 75–80 juta",
-    img: "/images/home/paket-exclusive.jpg",
+    img: "/images/home/f-paket-exc.jpg",
   },
 ];
 
 const layanan = [
-  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", img: "/images/home/tile-wo.jpg" },
-  { n: "Catering & Gubukan", d: "Prasmanan halal + live station", img: "/images/home/tile-catering.jpg" },
-  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", img: "/images/home/tile-dekor.jpg" },
-  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", img: "/images/home/tile-rias.jpg" },
-  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", img: "/images/home/tile-dok.jpg" },
-  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", img: "/images/home/tile-mc.jpg" },
+  { n: "Wedding Organizer", d: "Koordinasi dari persiapan sampai hari-H", img: "/images/home/f-kirab.jpg" },
+  { n: "Catering & Gubukan", d: "Prasmanan halal + live station", img: "/images/home/f-food-tile.jpg" },
+  { n: "Dekorasi Pelaminan", d: "Pelaminan adat & modern", img: "/images/home/f-pelaminan.jpg" },
+  { n: "Rias & Busana Pengantin", d: "Rias dan busana adat", img: "/images/home/f-rias.jpg" },
+  { n: "Dokumentasi Foto & Video", d: "Album, video, file master", img: "/images/home/f-detail.jpg" },
+  { n: "Musik & Hiburan", d: "Organ tunggal, band, campursari", img: "/images/home/f-organ.jpg" },
   { n: "Sewa Tenda", d: "Tenda untuk acara di rumah", img: "/images/home/tile-tenda.jpg" },
   { n: "Undangan Digital", d: "8 desain, link per tamu", img: "/images/home/tile-undangan.jpg" },
 ];
 
 const galeri = [
-  { img: "/images/home/gal-1.jpg", alt: "Pengantin adat Jawa di antara rangkaian bunga" },
-  { img: "/images/home/gal-2.jpg", alt: "Pengantin adat Koto Gadang" },
-  { img: "/images/home/gal-3.jpg", alt: "Pengantin adat Jawa berbusana marun" },
-  { img: "/images/home/gal-4.jpg", alt: "Tari penyambutan pengantin" },
-  { img: "/images/home/gal-5.jpg", alt: "Gerbang bunga pelaminan" },
+  { img: "/images/home/f-kiss.jpg", alt: "Pengantin adat Jawa di lorong bunga" },
+  { img: "/images/home/f-maroon.jpg", alt: "Pengantin berbusana marun di pelaminan bunga" },
+  { img: "/images/home/f-sunda.jpg", alt: "Pengantin adat Sunda berbusana putih" },
+  { img: "/images/home/f-tari.jpg", alt: "Tarian penyambutan pengantin" },
+  { img: "/images/home/f-gate.jpg", alt: "Gerbang bunga menuju pelaminan" },
 ];
 
 const hidangan = [
-  { img: "/images/home/hid-1.jpg", alt: "Prasmanan" },
-  { img: "/images/home/hid-2.jpg", alt: "Sate ayam" },
-  { img: "/images/home/hid-3.jpg", alt: "Hidangan Indonesia" },
+  { img: "/images/home/f-food-1.jpg", alt: "Prasmanan" },
+  { img: "/images/home/f-food-2.jpg", alt: "Lauk prasmanan di pemanas saji" },
+  { img: "/images/home/f-food-3.jpg", alt: "Asinan dengan kerupuk merah" },
 ];
 
 const testi = [
@@ -93,7 +92,7 @@ export function Home() {
     <div className="hm">
       {/* 01 Hero */}
       <section className="hm-hero" id="hero">
-        <Image src="/images/home/hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
+        <Image src="/images/home/f-hero.jpg" alt="" fill priority sizes="100vw" className="hm-cover" />
         <div className="hm-hero-shade" />
         <SiteHeader />
         <div className="hm-hero-body">
@@ -183,6 +182,7 @@ export function Home() {
           <h2 className="hm-h-lg">Hasil kerja kami</h2>
         </div>
         <div className="hm-gal">
+          <CinematicVideo />
           <div className="hm-gal-row">
             {galeri.slice(0, 2).map((g, i) => (
               <div key={g.img} className={`hm-gal-i hm-gal-r1-${i}`}>
@@ -275,7 +275,7 @@ export function Home() {
           </Btn>
         </div>
         <div className="hm-about-img">
-          <Image src="/images/home/tentang.jpg" alt="Tim Boenda Ida bekerja" fill sizes="(max-width: 900px) 100vw, 664px" className="hm-cover" />
+          <Image src="/images/home/f-tentang.jpg" alt="Tim Boenda Ida bekerja" fill sizes="(max-width: 900px) 100vw, 664px" className="hm-cover" />
         </div>
       </section>
 
